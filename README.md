@@ -4,8 +4,6 @@ Dashboard en Power BI que explora la relación entre el voto inválido y
 variables socioeconómicas a nivel comunal, en las primeras elecciones
 con voto obligatorio en Chile.
 
-> Proyecto realizado en conjunto con [nombre de tu compañera], Universidad de Chile.
-
 ## Vista del dashboard
 
 ![Reporte: mapa y resultados por elección](capturas/3.png)
@@ -31,13 +29,6 @@ ruralidad, la pobreza y la escolaridad?
 3. Visualización: mapa regional, comparación entre elecciones, ranking por comuna
    y gráficos de dispersión por variable socioeconómica.
 
-## Hallazgos
-- [Hallazgo 1]
-- [Hallazgo 2]
-- [Hallazgo 3]
-
-## Mi aporte
-[Qué hiciste tú: limpieza en R, medidas DAX, diseño de las páginas, etc.]
 
 ## Archivos
 - `Informe_BI_Urrutia.pbix`: dashboard completo
